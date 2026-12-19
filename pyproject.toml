@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faithkv-lab"
+version = "0.1.0"
+description = "Toy simulation of faithfulness collapse in cross-model KV-cache sharing (FaithKV, arXiv:2612.28330)"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["faithkv_lab"]
